@@ -1,0 +1,16 @@
+{
+  "thresholds": {
+    "glass_break": 0.6,
+    "gunshot_explosion": 0.2,
+    "door_forced": 0.55,
+    "scream": 0.35,
+    "cry_help": 0.7,
+    "fire_alarm_siren": 0.75,
+    "loud_impact": 0.8,
+    "air_leak_hiss": 0.6
+  },
+  "window": 3,
+  "min_hits": 1,
+  "cooldown_s": 10.0,
+  "silence_db": -60.0
+}

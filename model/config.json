@@ -1,0 +1,87 @@
+{
+  "sr": 16000,
+  "window_s": 1.0,
+  "hop_s": 0.5,
+  "classes": [
+    "background_normal",
+    "glass_break",
+    "gunshot_explosion",
+    "door_forced",
+    "scream",
+    "cry_help",
+    "fire_alarm_siren",
+    "loud_impact",
+    "air_leak_hiss"
+  ],
+  "label_map": [
+    {
+      "class_id": 0,
+      "label": "background_normal",
+      "name_vi": "Âm thanh sinh hoạt bình thường",
+      "level": "Bình thường"
+    },
+    {
+      "class_id": 1,
+      "label": "glass_break",
+      "name_vi": "Tiếng kính vỡ",
+      "level": "Cao"
+    },
+    {
+      "class_id": 2,
+      "label": "gunshot_explosion",
+      "name_vi": "Tiếng súng hoặc tiếng nổ",
+      "level": "Khẩn cấp"
+    },
+    {
+      "class_id": 3,
+      "label": "door_forced",
+      "name_vi": "Đập cửa, cạy cửa phá hoại",
+      "level": "Trung bình / Cao"
+    },
+    {
+      "class_id": 4,
+      "label": "scream",
+      "name_vi": "Tiếng la hét hoảng loạn",
+      "level": "Khẩn cấp"
+    },
+    {
+      "class_id": 5,
+      "label": "cry_help",
+      "name_vi": "Tiếng khóc, kêu cứu",
+      "level": "Cao"
+    },
+    {
+      "class_id": 6,
+      "label": "fire_alarm_siren",
+      "name_vi": "Chuông báo cháy, còi báo động",
+      "level": "Khẩn cấp"
+    },
+    {
+      "class_id": 7,
+      "label": "loud_impact",
+      "name_vi": "Đổ sập, va chạm lớn, vật rơi",
+      "level": "Cao"
+    },
+    {
+      "class_id": 8,
+      "label": "air_leak_hiss",
+      "name_vi": "Tiếng xì khí, rò rỉ khí/hơi",
+      "level": "Cao"
+    }
+  ],
+  "thresholds": {
+    "glass_break": 0.6,
+    "gunshot_explosion": 0.4,
+    "door_forced": 0.55,
+    "scream": 0.7,
+    "cry_help": 0.6,
+    "fire_alarm_siren": 0.35,
+    "loud_impact": 0.8,
+    "air_leak_hiss": 0.55
+  },
+  "smoothing": {
+    "window": 3,
+    "min_hits": 2
+  },
+  "cooldown_s": 10
+}
